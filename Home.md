@@ -18,17 +18,17 @@ Since spring-boot applications contains an embedded tomcat server by default, to
 java -jar depli-*.jar --server.port=9000
 ```
 
-If you are using depli which is built using source code, to initialize a datasource run depli jar file as,
+If you are using depli which is built by you using the source code, you might need to initialize the data source. To do that run depli jar file as,
 ```
 java -jar depli-*.jar \
 --spring.datasource.url=jdbc:h2:file:./depli \
 --spring.jpa.hibernate.ddl-auto=create \
 --spring.datasource.initialize=true
 ```
-Above will create a data source, a h2 database named as depli, which will be used by default.
+Above will create a data source, an h2 database named as **depli**, which will be used by default.
 
-### Running depli as a background process
-In unix environments simply use `nohup`,
+## Running depli as a background process
+In UNIX environments simply use `nohup`,
 ```
 nohup java -jar depli-*.jar &
 ```
