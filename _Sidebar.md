@@ -1,10 +1,10 @@
-### Home
-* Configurations
-* Readme
-* Run in background
-* Development
+#### [Home](https://github.com/lpsandaruwan/depli/wiki)
+* [Configurations](https://github.com/lpsandaruwan/depli/wiki#depli-configurations)
+* [Readme](https://github.com/lpsandaruwan/depli/blob/master/README.md)
+* [Run in background](https://github.com/lpsandaruwan/depli/wiki#running-depli-as-a-background-process)
+* [Development](https://github.com/lpsandaruwan/depli/wiki#development)
 
-### How to enable JMX RMI on app servers
-* Java applications
-* Tomcat
-* Wildfly/JBOSS
+#### [How to enable JMX RMI on app servers](https://github.com/lpsandaruwan/depli/wiki/Enabling-JMX-RMI-on-remote-resources)
+* [Java applications](https://github.com/lpsandaruwan/depli/wiki/Enabling-JMX-RMI-on-remote-resources#java-applications)
+* [Tomcat](https://github.com/lpsandaruwan/depli/wiki/Enabling-JMX-RMI-on-remote-resources#tomcat)
+* [Wildfly/JBOSS](https://github.com/lpsandaruwan/depli/wiki/Enabling-JMX-RMI-on-remote-resources#wildflyjboss)
