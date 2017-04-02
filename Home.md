@@ -38,5 +38,5 @@ javaw -jar depli-VERSION.jar
 ```
 
 ## Development
-Depli is built using **spring-boot**, **AngularJs**, **Angular material** and **Angular-chart.js** as a single page application.
-Supports JDK version 7 or later versions. Frontend assets are added as **webjars**. To build the application, please follow the [depli readme](https://github.com/lpsandaruwan/depli/blob/master/README.md).
+Depli has been built using **spring-boot**, **AngularJs**, **Angular material** and **Angular-chart.js** and frontend works as a single page application.
+Supports JDK version 7 or later versions. Frontend assets are added as **webjars**. To build the application from source code, please follow the [depli readme](https://github.com/lpsandaruwan/depli/blob/master/README.md).
